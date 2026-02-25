@@ -1,0 +1,18 @@
+# Environment and secrets
+.env
+.env.local
+*.env
+credentials/
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.eggs/
+
+# Data (email history stays local)
+data/
